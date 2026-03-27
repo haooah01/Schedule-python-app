@@ -21,7 +21,7 @@ pyasn1_modules==0.4.2
 pydantic==2.11.5
 pydantic_core==2.33.2
 pyparsing==3.2.3
-requests==2.32.3
+requests==2.33.0
 rsa==4.9.1
 tqdm==4.67.1
 typing-inspection==0.4.1
